@@ -173,7 +173,7 @@ def header(theme):
 .tr{{stroke-dasharray:300 300;animation:trace 6s linear infinite}}
 """
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
-         f'aria-label="Keanu JP. — Backend Engineering, Bandung, Indonesia">',
+         f'aria-label="Keanu JP. — Software Engineer, Bandung, Indonesia">',
          f'<style>{font_css(("Display", "Mono"))}{css}</style>',
          f'<rect width="{W}" height="{H}" fill="{T["bg"]}"/>',
          crop_marks(W, H, T["mute"])]
@@ -181,7 +181,7 @@ def header(theme):
     # top rail
     o.append(f'<g class="m" font-size="14" letter-spacing="1.4" fill="{T["ink"]}">'
              f'<text x="48" y="58">KEANU JALER PANGESTU</text>'
-             f'<text x="600" y="58" text-anchor="middle">INDEX N°01 — BACKEND</text>'
+             f'<text x="600" y="58" text-anchor="middle">INDEX N°01 — SOFTWARE</text>'
              f'<text x="1152" y="58" text-anchor="end">06°55′S  107°36′E</text></g>')
     o.append(f'<path d="M48 74H1152" stroke="{T["ink"]}" stroke-width="1.5"/>')
     # ruler ticks under rail
@@ -194,14 +194,14 @@ def header(theme):
     # small marginalia next to JP.
     o.append(f'<g class="m" font-size="13.5" fill="{T["mute"]}">'
              + "".join(f'<text x="346" y="{322 + k * 21}"><tspan fill="{T["ink"]}">{a}</tspan><tspan x="406">{b}</tspan></text>'
-                       for k, (a, b) in enumerate([("ROLE", "Back End Developer"), ("AT", "PT Data Integrasi Inovasi"),
-                                                   ("STACK", "Node.js / PostgreSQL"), ("PREV", "App Support · KPSG")]))
+                       for k, (a, b) in enumerate([("FOCUS", "Backend systems"), ("CORE", "APIs / Databases"),
+                                                   ("LANG", "TypeScript / SQL"), ("OPS", "Linux / Observability")]))
              + '</g>')
     o.append(f'<path d="M346 296h24" stroke="{T["accent"]}" stroke-width="2"/>')
 
     # role block
     o.append(f'<path d="M48 470H600" stroke="{T["ink"]}" stroke-width="1.5"/>')
-    o.append(f'<text x="48" y="500" class="mb" font-size="17" letter-spacing="3" fill="{T["ink"]}">BACKEND ENGINEERING</text>')
+    o.append(f'<text x="48" y="500" class="mb" font-size="17" letter-spacing="3" fill="{T["ink"]}">SOFTWARE ENGINEER</text>')
     o.append(f'<text x="600" y="500" class="m" font-size="14" text-anchor="end" fill="{T["mute"]}">Bandung, Indonesia</text>')
     o.append(f'<text x="48" y="528" class="m" font-size="14" fill="{T["mute"]}">Databases, transactions &amp; production reliability.</text>')
 

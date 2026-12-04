@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="KEANU JP. — Backend Engineering, Bandung, Indonesia" src="./assets/header-light.svg" width="100%">
+  <img alt="KEANU JP. — Software Engineer, Bandung, Indonesia" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <sub><a href="https://www.linkedin.com/in/keanujp">LINKEDIN ↗</a> &nbsp; / &nbsp; <a href="mailto:keanujalerr.kj@gmail.com">EMAIL ↗</a> &nbsp; / &nbsp; <a href="https://github.com/keanuken">GITHUB ↗</a></sub>
@@ -31,7 +31,7 @@
 <td valign="top"><sub>03 / EXPERIENCE</sub></td>
 <td valign="top">
 <sub>2026 — PRESENT / HEALTHCARE</sub>
-<h3>PT Data Integrasi Inovasi</h3>
+<p><strong>PT Data Integrasi Inovasi</strong></p>
 <p>Back End Developer</p>
 <p>Developing backend services and transactional workflows for hospital information systems, from clinical records to back-office operations.</p>
 <ul>
@@ -41,7 +41,7 @@
 </ul>
 <hr>
 <sub>2025 — 2026 / FINTECH</sub>
-<h3>PT Karyaputra Surya Gemilang (KPSG)</h3>
+<p><strong>PT Karyaputra Surya Gemilang (KPSG)</strong></p>
 <p>IT Application Support · Client placement at PT Soluix Finteknologi Indonesia</p>
 <ul>
 <li>Production incident investigation, log tracing and preliminary root-cause analysis.</li>
@@ -67,7 +67,7 @@
 <td valign="top"><sub>05 / EDUCATION</sub></td>
 <td valign="top">
 <sub>2020 — 2025 / BANDUNG</sub>
-<h3>Institut Teknologi Nasional Bandung (ITENAS)</h3>
+<p><strong>Institut Teknologi Nasional Bandung (ITENAS)</strong></p>
 <p>Bachelor's degree in Information Systems</p>
 </td>
 </tr>
