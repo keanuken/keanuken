@@ -195,7 +195,7 @@ def header(theme):
     o.append(f'<g class="m" font-size="13.5" fill="{T["mute"]}">'
              + "".join(f'<text x="346" y="{322 + k * 21}"><tspan fill="{T["ink"]}">{a}</tspan><tspan x="406">{b}</tspan></text>'
                        for k, (a, b) in enumerate([("ROLE", "Back End Developer"), ("AT", "PT Data Integrasi Inovasi"),
-                                                   ("STACK", "Node.js / PostgreSQL"), ("PREV", "Fintech · KPSG")]))
+                                                   ("STACK", "Node.js / PostgreSQL"), ("PREV", "App Support · KPSG")]))
              + '</g>')
     o.append(f'<path d="M346 296h24" stroke="{T["accent"]}" stroke-width="2"/>')
 
@@ -254,7 +254,7 @@ def header(theme):
 def ticker(theme):
     T = THEMES[theme]
     W, H = 1200, 68
-    words = ["HEALTHCARE SYSTEMS", "FINANCIAL TECHNOLOGY", "ENTERPRISE APPLICATIONS",
+    words = ["BACKEND SYSTEMS", "EMR", "WAREHOUSE", "ACCOUNTING", "PAYMENTS",
              "REST APIs", "POSTGRESQL", "SQL SERVER", "INCIDENT RESPONSE", "DATA INTEGRITY"]
     fs, ls, gap = 19, 2.4, 52
     cw = fs * 0.6 + ls
@@ -264,7 +264,7 @@ def ticker(theme):
         x += len(wd) * cw + gap
     period = x
     css = BASE_CSS + f"@keyframes mv{{from{{transform:translateX(0)}}to{{transform:translateX(-{period:.1f}px)}}}}.mv{{animation:mv 40s linear infinite}}"
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Healthcare systems, financial technology, enterprise applications">',
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Backend systems: EMR, warehouse, accounting, payments">',
          f'<style>{font_css(("Mono",))}{css}</style>',
          f'<rect width="{W}" height="{H}" fill="{T["ink"]}"/>', '<g class="mv">']
     rep = 0

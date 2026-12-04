@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ticker-dark.svg">
-  <img alt="Healthcare systems / Financial technology / Enterprise applications" src="./assets/ticker-light.svg" width="100%">
+  <img alt="Backend systems / EMR / Warehouse / Accounting / Payments" src="./assets/ticker-light.svg" width="100%">
 </picture>
 
 <table width="100%">
@@ -15,15 +15,16 @@
 <td width="24%" valign="top"><sub>01 / PROFILE</sub></td>
 <td width="76%" valign="top">
 <p>I develop software for business operations, with a focus on backend systems, databases, and production reliability.</p>
-<p>My work spans healthcare, financial technology, and independent commercial software.</p>
+<p>My work covers EMR, warehouse, accounting and payment systems, along with production support and independent commercial software.</p>
 </td>
 </tr>
 <tr>
 <td valign="top"><sub>02 / DOMAINS</sub></td>
 <td valign="top">
-<p>Healthcare systems &nbsp; <sub>01</sub></p>
-<p>Financial technology &nbsp; <sub>02</sub></p>
-<p>Enterprise applications &nbsp; <sub>03</sub></p>
+<p>Back-office &amp; ERP systems &nbsp; <sub>01</sub></p>
+<p>Electronic medical records &nbsp; <sub>02</sub></p>
+<p>Payments &amp; transactions &nbsp; <sub>03</sub></p>
+<p>Enterprise applications &nbsp; <sub>04</sub></p>
 </td>
 </tr>
 <tr>
@@ -32,10 +33,10 @@
 <sub>2026 — PRESENT / HEALTHCARE</sub>
 <h3>PT Data Integrasi Inovasi</h3>
 <p>Back End Developer</p>
-<p>Developing backend services and transactional workflows for healthcare information systems.</p>
+<p>Developing backend services and transactional workflows for hospital information systems, from clinical records to back-office operations.</p>
 <ul>
 <li>REST APIs, business rules and relational database queries.</li>
-<li>Billing, procurement, warehouse and pharmacy inventory workflows.</li>
+<li>EMR and back-office modules: warehouse, accounting, payment and related workflows.</li>
 <li>Data integrity, system integration and production troubleshooting.</li>
 </ul>
 <hr>
